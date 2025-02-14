@@ -10,4 +10,4 @@ set.seed(1)
 
 noise <- rnorm(n, mean = 0, sd = 10)  # Random noise
 
-Blood_Pressure_Systolic <- 0.6 * Blood_Pressure_Diastolic + noise  # SBP depends on DBP + noise
+Blood_Pressure_Systolic <- 0.8 * Blood_Pressure_Diastolic + noise  # SBP depends on DBP + noise
